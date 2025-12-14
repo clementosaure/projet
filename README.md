@@ -43,6 +43,7 @@ src/
 
 ## Utilisation de l'IA
 J'ai utilisé l'IA gemini 3 Pro dans ce projet. Je l'ai utilisée pourl'autocomplétion du code, pour m'aider à corriger les erreurs et également pour refactoriser le code.
+L'ia a donc été utilisée dans toutes les pages en mode auto-complétion, et pour les pages "crew" et "rockets" pour la refactorisation.
 
 ## Démarrage Rapide
 
